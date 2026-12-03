@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=DataViewer
+Comment=Desktop stock quote overlay
+Exec=/bin/bash /home/stairmed/Downloads/DataViewer/start.sh
+Path=/home/stairmed/Downloads/DataViewer
+Icon=/home/stairmed/Downloads/DataViewer/client/icons/tray.png
+Terminal=false
+Categories=Office;Finance;
+StartupNotify=false

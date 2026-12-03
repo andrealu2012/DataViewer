@@ -58,7 +58,6 @@ class StockOverlayEvents:
                 on_release=self._on_hotkey_release,
             )
             self.listener.start()
-            print(f"Hotkey enabled: {self.hotkey_modifier}+{self.hotkey_key}")
         except Exception as exc:
             print(f"Failed to start hotkey listener: {exc}")
 
